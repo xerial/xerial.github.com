@@ -1,6 +1,12 @@
-_site/*
-*~
+_site/
+.jekyll-cache/
+.jekyll-metadata
+vendor/
+Gemfile.lock
+.sass-cache/
+.bundle/
 
+*~
 Thumbs.db
 .DS_Store
 

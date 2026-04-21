@@ -1,8 +1,9 @@
 ---
 layout: page
 title: 斉藤 太郎 (Taro L. Saito, PhD)
+lang: ja
 ---
-![leo]({{SITE_URL}}/image/leo.png) ![email]({{SITE_URL}}/image/leo-email.png) [English](/leo)/Japanese
+![斉藤太郎](/image/leo.png) ![leo at xerial dot org](/image/leo-email.png) [English](/leo) / Japanese
 
 ソフトウェアエンジニア, [Treasure Data](http://www.treasuredata.com/)
 
@@ -24,7 +25,7 @@ title: 斉藤 太郎 (Taro L. Saito, PhD)
 
 ## 紹介記事
 
-2008年4月 NTTサイバー研の鬼塚さんとのインタビュー（電子情報通信学会 ニュースレター）記事。([PDF]({{BASE_PATH}}/pub/paper/2008/letter1.pdf))
+2008年4月 NTTサイバー研の鬼塚さんとのインタビュー（電子情報通信学会 ニュースレター）記事。([PDF](/pub/paper/2008/letter1.pdf))
 
 ## 履歴 (CV: Curriculum Vitae)
 

@@ -1,6 +1,11 @@
----
-theme :
-  name : twitter
----
-{% include JB/setup %}
-{% include themes/twitter/default.html %}
+<!doctype html>
+<html lang="{{ page.lang | default: site.lang | default: 'en' }}">
+  {%- include head.html -%}
+  <body>
+    {%- include header.html -%}
+    <main class="site-main">
+      {{ content }}
+    </main>
+    {%- include footer.html -%}
+  </body>
+</html>
