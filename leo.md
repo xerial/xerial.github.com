@@ -1,73 +1,74 @@
 ---
 layout: page
 title: Taro L. Saito, Ph.D.
+tagline: Software Engineer · Database Researcher · Cupertino, CA
 ---
-![leo]({{SITE_URL}}/image/leo.png) ![email]({{SITE_URL}}/image/leo-email.png) English/[Japanese](/leoj)
+![Photo of Taro L. Saito](/image/leo.png) ![leo at xerial dot org](/image/leo-email.png) English / [Japanese](/leoj)
 
 ### Profile
 
-Ph.D., Software Engineer at [Treasure Data.](http://www.treasuredata.com/)
+Senior Principal Software Engineer at [Treasure Data](https://www.treasuredata.com/),
+based in Cupertino, California. Ph.D. in Computer Science from the University
+of Tokyo. Creator of [Wvlet](https://wvlet.org/wvlet/),
+[Airframe](https://wvlet.org/airframe),
+[sqlite-jdbc](https://github.com/xerial/sqlite-jdbc), and
+[snappy-java](https://github.com/xerial/snappy-java).
 
-* [Linked-in](https://www.linkedin.com/in/taro-l-saito-b0709387/)
 * [GitHub @xerial](https://github.com/xerial)
-* X (formerly Twitter) [@taroleo](https://twitter.com/taroleo)
+* [LinkedIn](https://www.linkedin.com/in/taro-l-saito-b0709387/)
 * [Mastodon @taroleo](https://mastodon.social/@taroleo)
-* Aritcles at [Medium](https://medium.com/@taroleo)
+* [X (Twitter) @taroleo](https://twitter.com/taroleo)
+* [Articles on Medium](https://medium.com/@taroleo)
 
-### Programming 
+### Programming
 
-* Language Skills: Scala (current favorite), Java, C/C++, Ruby, Python, Perl, R, Scheme, OCaml, Z80, etc.
-  * [Airframe: Essential Building Blocks For Scala](https://wvlet.org/airframe/) 
-* [Software]({{BASE_PATH}}/software)
+* Primary languages today: Scala, Rust, TypeScript
+* Other languages I&rsquo;ve shipped with: Java, C/C++, Ruby, Python, Perl, R, Scheme, OCaml, Z80
+* Current open-source work — see [Software](/software)
+  * [Wvlet](https://wvlet.org/wvlet/) — flow-style query language for SQL engines
+  * [Airframe](https://wvlet.org/airframe) — essential building blocks for Scala
+  * [uni](https://wvlet.org/uni/) — Scala 3 utilities, refined
+  * [Runi](https://github.com/wvlet/runi) — curated Rust foundation libraries
 
-### Publications 
-* see [Pulblications]({{SITE_URL}}/publication)
-* [My DBLP Entry](http://www.informatik.uni-trier.de/~ley/db/indices/a-tree/s/Saito:Taro_L=.html)
+### Publications
 
-### Articles
-* [Scala Cookbook](http://xerial.org/scala-cookbook) <http://xerial.org/scala-cookbook> (in Japanese)
-  * Tutorial of the Scala programming language
-* Presentations
- * [Speaker Deck](https://speakerdeck.com/xerial)
- * [SlideShare](http://www.slideshare.net/taroleo/)
+* See [Publications](/publication)
+* [DBLP entry](https://dblp.org/pid/48/4804.html)
 
-### Blogs
+### Articles & Talks
 
-* Leo's Chronicle (in Japanese): <http://leoclock.blogspot.com>
- 
-### Curriculum Vitae (CV) 
+* [Scala Cookbook (Japanese)](https://xerial.org/scala-cookbook/) — Scala language tutorial
+* Presentations: [Speaker Deck](https://speakerdeck.com/xerial) · [SlideShare](https://www.slideshare.net/taroleo/)
+* Blog: [Leo&rsquo;s Chronicle (Japanese)](http://leoclock.blogspot.com)
 
-* **March 2002** : Bachelor of Science (Department of Information Science, Faculty of Science, University of Tokyo, Japan)
-* **March 2004** : Master of Information Science and Technology (Department of Computer Science, Graduate School of Information Science and Technology, University of Tokyo, Japan)
-* **April 2005 - March 2007** : Research fellow of the Japan Society for the Promotion of Science (JSPS)
-* **March 2007** : Ph.D. (Department of Computer Science, Graduate School of Information Science and Technology, University of Tokyo, Japan)   
-* **April 2007 - February 2014** : Assistant Professor at [Morishita Laboratory](http://mlab.cb.k.u-tokyo.ac.jp), [Department of Computational Biology, Graduate School of Frontier Sciences](http://www.cb.k.u-tokyo.ac.jp/?lang=en), [University of Tokyo](http://www.u-tokyo.ac.jp/index_e.html).
-* **March 2014 - June 2015** : Software Engineer at [Treasure Data, Inc. (Japan)](https://www.treasuredata.com/)
-* **July 2015 - July 2018**: Software Engineer at [Treasure Data, Inc. (US Headquarters)](https://www.treasuredata.com/)
-* **July 2018 - April 2023**: Principal Software Engineer at [Treasure Data](https://www.treasuredata.com/)
-* **April 2023 - (current)**: Senior Principal Software Engineer at [Treasure Data](https://www.treasuredata.com/)
+### Curriculum Vitae
 
-### Research Interests 
+* **Mar 2002** — B.S., Information Science, Faculty of Science, University of Tokyo
+* **Mar 2004** — M.S., Computer Science, Graduate School of Information Science and Technology, University of Tokyo
+* **Apr 2005 – Mar 2007** — Research Fellow, Japan Society for the Promotion of Science (JSPS)
+* **Mar 2007** — Ph.D., Computer Science, Graduate School of Information Science and Technology, University of Tokyo
+* **Apr 2007 – Feb 2014** — Assistant Professor, [Morishita Laboratory](http://mlab.cb.k.u-tokyo.ac.jp), [Department of Computational Biology](http://www.cb.k.u-tokyo.ac.jp/?lang=en), Graduate School of Frontier Sciences, University of Tokyo
+* **Mar 2014 – Jun 2015** — Software Engineer, [Treasure Data, Inc. (Japan)](https://www.treasuredata.com/)
+* **Jul 2015 – Jun 2018** — Software Engineer, [Treasure Data, Inc. (US HQ)](https://www.treasuredata.com/)
+* **Jul 2018 – Mar 2023** — Principal Software Engineer, [Treasure Data](https://www.treasuredata.com/)
+* **Apr 2023 – present** — Senior Principal Software Engineer, [Treasure Data](https://www.treasuredata.com/)
 
-#### Database Management Systems 
-* Database systems on the cloud 
+### Research Interests
+
+#### Query Languages & Database Systems
+* Flow-style query languages and cross-SQL compilation ([Wvlet](https://wvlet.org/wvlet/))
+* Cloud-scale database systems
   * Query and workload optimization
   * Transaction processing
-  * Database Storage & Indexes
-* Cluster computing platform for Genome Sciences
-  * [Silk](http://xerial.org/silk)
+  * Database storage and indexes
+* Distributed data processing
 
-
-#### Genome Sciences 
-* See also [Projects in Genome Sciences]({{BASE_PATH}}/genome-science)
-* Biological data management
-* Personal genome analysis
-* Visualization
+#### Genome Sciences
+* See also [Projects in Genome Sciences](/genome-science)
+* Biological data management and personal genome analysis
+* Genome visualization:
   * [UTGB (University of Tokyo Genome Browser)](http://utgenome.org)
-  * [*Saccharomyces Cerevisiae* Morphological Database (SCMD)](http://scmd.gi.k.u-tokyo.ac.jp)
-  * UTGB Medaka <http://utgenome.org/UTGBMedaka>
-  * MachiBase <http://machibase.gi.k.u-tokyo.ac.jp>
-* Transcription start sites analysis in *C. elegans*.  
-  * WormTSS : <http://wormtss.utgenome.org/>
-
-
+  * [*Saccharomyces cerevisiae* Morphological Database (SCMD)](http://scmd.gi.k.u-tokyo.ac.jp)
+  * UTGB Medaka — <http://utgenome.org/UTGBMedaka>
+  * MachiBase — <http://machibase.gi.k.u-tokyo.ac.jp>
+* Transcription start sites analysis in *C. elegans* — [WormTSS](http://wormtss.utgenome.org/)

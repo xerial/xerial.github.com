@@ -3,7 +3,16 @@ layout: page
 title: Publications
 ---
 
-[Taro L. Saito](/leo), [DBLP Entry](http://www.informatik.uni-trier.de/~ley/db/indices/a-tree/s/Saito:Taro_L=.html)
+[Taro L. Saito](/leo), [DBLP Entry](https://dblp.org/pid/48/4804.html)
+
+### Books
+
+- Martin Kleppmann. **データ指向アプリケーションデザイン ―信頼性、拡張性、保守性の高い分散システム設計の原理**
+  (Japanese edition of *Designing Data-Intensive Applications*).
+  [Taro L. Saito](/leo) (supervising translator, 監訳), Ryuji Tamagawa (translator, 訳).
+  O&rsquo;Reilly Japan, July 2019.
+  [O&rsquo;Reilly Japan](https://www.oreilly.co.jp/books/9784873118703/) ·
+  [Amazon](https://www.amazon.co.jp/dp/4873118700/)
 
 ### Refereed Conference/Journal Papers
 

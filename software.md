@@ -1,37 +1,58 @@
 ---
 layout: page
 title: Software
-category : software
+tagline: Open-source projects I design, build, and maintain.
 ---
 
-## Programming Support
+## Query Languages & Data
 
-### [airframe](http://wvlet.org/airframe)
-- A collection of libraries (logging, dependency injection, RPC, etc.) for building full-fledged applications in Scala
+### [Wvlet](https://wvlet.org/wvlet/)
+A flow-style query language for SQL engines. Wvlet (pronounced *weave-let*)
+compiles to SQL for DuckDB, Trino, Hive, and other engines, making data
+pipelines composable and reproducible. Source:
+<https://github.com/wvlet/wvlet>.
 
-## Data Processing
+## Scala Ecosystem
+
+### [Airframe](https://wvlet.org/airframe)
+Essential building blocks for Scala — dependency injection, structured
+logging, RPC, HTTP, JSON, MessagePack, and the
+[AirSpec](https://wvlet.org/airframe/docs/airspec) testing framework.
+Source: <https://github.com/wvlet/airframe>.
+
+### [uni](https://wvlet.org/uni/)
+Essential Scala utilities, refined for Scala 3 with minimal dependencies —
+Design (DI), logging, JSON, MessagePack, Rx, HTTP client, control flow.
+Source: <https://github.com/wvlet/uni>.
+
+### [LArray](https://github.com/xerial/larray)
+Large off-heap arrays and memory-mapped files for Java and Scala, beyond
+the 2 GB JVM array limit.
+
+## Rust
+
+### [Runi](https://github.com/wvlet/runi)
+A curated collection of small, composable Rust libraries for building
+reliable infrastructure and CLI tools.
+
+## Java Libraries
 
 ### [sqlite-jdbc](https://github.com/xerial/sqlite-jdbc)
-JDBC driver for using [SQLite](http://sqlite.org) databases in Java. SQLite is a ready-to-use relational-database engine that stores data into a single file (or multiple files).
+The JDBC driver for [SQLite](https://sqlite.org). Embedded in thousands of
+Java and Scala projects; one of the most widely used JDBC drivers in the
+ecosystem.
 
 ### [snappy-java](https://github.com/xerial/snappy-java)
-Fast compressor and decompressor for Java.
+Fast Snappy compressor and decompressor for Java, bundled in many
+big-data stacks.
 
-### [LArray](https://github.com/xerial/larray) 
-Large off-heap arrays and mmap for Java and Scala.
-
-### [Silk](http://xerial.org/silk)
-Framework for managing data processing workflows for SQL and unix commands
-
-* GitHub: <https://github.com/xerial/silk>
-
-## Scala sbt plugins
-
-### [sbt-sonatype](https://github.com/xerial/sbt-sonatype)
-A sbt plugin for publishing Scala and Java project to the Maven central repository.
+## sbt Plugins
 
 ### [sbt-pack](https://github.com/xerial/sbt-pack)
-A sbt plugin for creating distirbutable Scala packages.
+Create distributable Scala application packages from sbt.
 
-### [sbt-jcheckstyle](https://github.com/xerial/sbt-jcheckstyle)
-A sbt plugin for checking Java code style
+### [sbt-sonatype](https://github.com/xerial/sbt-sonatype)
+Publish Scala and Java projects to Maven Central directly from sbt.
+
+### [sbt-sql](https://github.com/xerial/sbt-sql)
+Generate Scala case classes from `.sql` files at compile time.
