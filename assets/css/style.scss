@@ -321,16 +321,21 @@ th, td { text-align: left; padding: 0.5em 0.75em; border-bottom: 1px solid var(-
 /* Hero ---------------------------------------------------------------- */
 
 .hero {
-  text-align: center;
-  padding: 2.5em 0 3em;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: 1.25em;
+  align-items: center;
+  text-align: left;
+  padding: 1.5em 0 2.5em;
   border-bottom: 1px solid var(--border-soft);
   margin-bottom: 3em;
 }
 
 .hero-avatar {
-  width: 96px;
-  height: 96px;
-  margin: 0 auto 1.25em;
+  grid-row: 1 / span 2;
+  width: 80px;
+  height: 80px;
+  margin: 0;
   border-radius: 50%;
   overflow: hidden;
   background: var(--bg-elev);
@@ -349,16 +354,20 @@ th, td { text-align: left; padding: 0.5em 0.75em; border-bottom: 1px solid var(-
 .hero-name {
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: clamp(1.9rem, calc(1.5rem + 1.6vw), 2.5rem);
-  letter-spacing: -0.025em;
-  margin: 0 0 0.35em;
+  grid-column: 2;
+  align-self: end;
+  font-size: clamp(1.4rem, calc(1.2rem + 0.6vw), 1.75rem);
+  letter-spacing: -0.02em;
+  margin: 0 0 0.15em;
   color: var(--fg);
 }
 
 .hero-role {
+  grid-column: 2;
+  align-self: start;
   color: var(--fg-muted);
-  font-size: 0.98rem;
-  margin: 0 0 1em;
+  font-size: 0.95rem;
+  margin: 0;
 }
 
 .hero-role a {
@@ -367,16 +376,19 @@ th, td { text-align: left; padding: 0.5em 0.75em; border-bottom: 1px solid var(-
 }
 
 .hero-bio {
-  max-width: 46ch;
-  margin: 0 auto 1.5em;
+  grid-column: 1 / -1;
+  max-width: 62ch;
+  margin: 1.25em 0 0;
   color: var(--fg-soft);
 }
 
 /* Social row ---------------------------------------------------------- */
 
+.hero .social-row { grid-column: 1 / -1; margin-bottom: 0; }
+
 .social-row {
   display: flex;
-  justify-content: center;
+  justify-content: flex-start;
   gap: 0.5em;
   margin: 1.5em 0;
 }
@@ -599,7 +611,7 @@ th, td { text-align: left; padding: 0.5em 0.75em; border-bottom: 1px solid var(-
     margin-left: 0;
   }
   .site-main { padding: 2em 1.25em 3em; }
-  .hero { padding: 1.5em 0 2em; }
-  .hero-avatar { width: 80px; height: 80px; }
+  .hero { padding: 1em 0 2em; column-gap: 1em; }
+  .hero-avatar { width: 64px; height: 64px; }
   .section { margin: 2.5em 0; }
 }
