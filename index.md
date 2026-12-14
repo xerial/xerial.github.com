@@ -34,17 +34,17 @@ description: >-
   </header>
   <div class="card-grid">
     <a class="card card-featured" href="https://wvlet.org/wvlet/">
-      <h3>Wvlet</h3>
+      <h3 class="card-title-logo"><img class="card-logo" src="/image/logos/wvlet.svg" alt="" width="40" height="40">Wvlet</h3>
       <p>A flow-style query language and DBMS. Wvlet runs queries on its own columnar engine and can also compile them to SQL for DuckDB, Trino, Snowflake, and Hive.</p>
       <span class="card-tag">Query language · DBMS</span>
     </a>
     <a class="card" href="https://wvlet.org/uni/">
-      <h3>Uni</h3>
+      <h3 class="card-title-logo"><img class="card-logo" src="/image/logos/uni.svg" alt="" width="40" height="40">Uni</h3>
       <p>Essential Scala 3 utilities for JVM, Scala.js, and Scala Native: object wiring, logging, JSON and MessagePack, Rx, HTTP, RPC, MCP servers, and testing. Uni is the successor of Airframe.</p>
       <span class="card-tag">Scala 3</span>
     </a>
     <a class="card" href="https://wvlet.org/airframe">
-      <h3>Airframe</h3>
+      <h3 class="card-title-logo"><img class="card-logo" src="/image/logos/airframe.svg" alt="" width="40" height="40">Airframe</h3>
       <p>Essential building blocks for Scala: dependency injection, logging, RPC, HTTP, JSON, MessagePack, and the AirSpec testing framework.</p>
       <span class="card-tag">Scala</span>
     </a>

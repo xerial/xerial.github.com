@@ -6,7 +6,7 @@ tagline: Open-source projects I design, build, and maintain.
 
 ## Query Languages & Data
 
-### [Wvlet](https://wvlet.org/wvlet/)
+### <img class="heading-logo" src="/image/logos/wvlet.svg" alt="" width="32" height="32"> [Wvlet](https://wvlet.org/wvlet/)
 A flow-style query language and DBMS. Wvlet (pronounced *weave-let*) starts
 from a table and pipes it through operators, in the order data flows. Wvlet
 runs queries on its own columnar engine, in-process on the JVM, Node.js, or
@@ -17,13 +17,13 @@ playground: <https://wvlet.org/wvlet/playground/>, source:
 
 ## Scala Ecosystem
 
-### [Uni](https://wvlet.org/uni/)
+### <img class="heading-logo" src="/image/logos/uni.svg" alt="" width="32" height="32"> [Uni](https://wvlet.org/uni/)
 Essential Scala 3 utilities for the JVM, Scala.js, and Scala Native: object
 wiring, logging, JSON and MessagePack, Rx, HTTP, RPC, MCP servers, web UI,
 and testing, with minimal dependencies. Uni is the Scala 3 successor of
 Airframe, and Wvlet is built on it. Source: <https://github.com/wvlet/uni>.
 
-### [Airframe](https://wvlet.org/airframe)
+### <img class="heading-logo" src="/image/logos/airframe.svg" alt="" width="32" height="32"> [Airframe](https://wvlet.org/airframe)
 Essential building blocks for Scala: dependency injection, structured
 logging, RPC, HTTP, JSON, MessagePack, and the
 [AirSpec](https://wvlet.org/airframe/docs/airspec) testing framework.
