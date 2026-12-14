@@ -15,7 +15,7 @@ description: >-
   <p class="hero-role">
     Senior Principal Software Engineer at
     <a href="https://www.treasure.ai/">Treasure AI</a> &middot;
-    Ph.D., Computer Science &middot; Cupertino, CA
+    Ph.D., Computer Science &middot; California
   </p>
   <p class="hero-bio">
     I design query languages, query engines, and open-source
@@ -128,7 +128,7 @@ description: >-
     <h2>About</h2>
   </header>
   <p>
-    I&rsquo;m based in Cupertino, California, originally from Tokyo. I earned
+    I&rsquo;m based in California, originally from Tokyo. I earned
     my Ph.D. from the Department of Computer Science at the University of
     Tokyo, and spent seven years as an assistant professor in computational
     biology before joining Treasure Data, now Treasure AI, in 2014. My work spans query

@@ -1,14 +1,14 @@
 ---
 layout: page
 title: Taro L. Saito, Ph.D.
-tagline: Software Engineer · Database Researcher · Cupertino, CA
+tagline: Software Engineer · Database Researcher · California
 ---
 ![Photo of Taro L. Saito](/image/leo.png) ![leo at xerial dot org](/image/leo-email.png) English / [Japanese](/leoj)
 
 ### Profile
 
 Senior Principal Software Engineer at [Treasure AI](https://www.treasure.ai/),
-formerly Treasure Data, based in Cupertino, California. Ph.D. in Computer Science from the University
+formerly Treasure Data, based in California. Ph.D. in Computer Science from the University
 of Tokyo. Creator of [Wvlet](https://wvlet.org/wvlet/),
 [Uni](https://wvlet.org/uni/), [Airframe](https://wvlet.org/airframe),
 [sqlite-jdbc](https://github.com/xerial/sqlite-jdbc), and

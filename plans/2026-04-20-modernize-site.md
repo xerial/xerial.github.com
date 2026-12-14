@@ -156,7 +156,7 @@ What shipped went well beyond the minimal "clean slate" the plan originally prop
 - **Palette.** GitHub-flavored neutrals with a calm blue accent (`#0969da` light / `#58a6ff` dark). Avoids the "vanilla Jekyll theme" look while staying restrained.
 - **Component system in the stylesheet.** Added reusable classes: `.hero`, `.hero-avatar` (circular, shadow, border), `.social-row` + `.social-link`, `.card` + `.card-grid` + `.card-minimal` + `.card-featured` (gradient highlight, full-width), `.section` + `.section-header`, `.link-arrow`, sticky header with `backdrop-filter`, active nav underbar via `aria-current`.
 - **Inline SVG social icons** in `_includes/social.html` (GitHub, LinkedIn, Mastodon, X, Medium) — zero JS, zero extra network hops.
-- **Content refresh.** `index.md`, `software.md`, and `leo.md` rewritten against live GitHub activity (checked via `gh` CLI): Wvlet featured as current primary work; Airframe, `uni`, Runi added; stale projects (Silk, sbt-jcheckstyle) dropped. Location updated to Cupertino, CA. DBLP link updated to modern URL.
+- **Content refresh.** `index.md`, `software.md`, and `leo.md` rewritten against live GitHub activity (checked via `gh` CLI): Wvlet featured as current primary work; Airframe, `uni`, Runi added; stale projects (Silk, sbt-jcheckstyle) dropped. Location updated to California. DBLP link updated to modern URL.
 - **New Books section** on `publication.md` crediting Leo as 監訳 (supervising translator) for the Japanese edition of Kleppmann's *Designing Data-Intensive Applications* (O'Reilly Japan, 2019).
 - **Nav pared down.** Genome Science dropped from top nav (still linked from home cards + About page).
 
