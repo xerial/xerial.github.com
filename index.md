@@ -67,6 +67,11 @@ description: >-
       <p>Fast Snappy compression and decompression for Java. A standard dependency in many big-data stacks.</p>
       <span class="card-tag">Java</span>
     </a>
+    <a class="card" href="https://github.com/msgpack/msgpack-java">
+      <h3>msgpack-java</h3>
+      <p>The MessagePack serializer implementation for Java.</p>
+      <span class="card-tag">Java</span>
+    </a>
     <a class="card" href="https://github.com/xerial/sbt-pack">
       <h3>sbt-pack</h3>
       <p>Create distributable Scala application packages from sbt.</p>

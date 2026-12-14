@@ -39,6 +39,9 @@ Java and Scala projects.
 Fast Snappy compressor and decompressor for Java, bundled in many
 big-data stacks.
 
+### [msgpack-java](https://github.com/msgpack/msgpack-java)
+The [MessagePack](https://msgpack.org/) serializer implementation for Java.
+
 ## sbt Plugins
 
 ### [sbt-pack](https://github.com/xerial/sbt-pack)
