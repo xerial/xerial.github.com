@@ -32,6 +32,7 @@ feed:
   path: atom.xml
 
 plugins:
+  - jekyll-redirect-from
   - jekyll-seo-tag
   - jekyll-sitemap
   - jekyll-feed

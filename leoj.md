@@ -18,7 +18,7 @@ Senior Principal Software Engineer, [Treasure AI](https://www.treasure.ai/) (旧
 ### プロジェクト
 * [Wvlet](https://wvlet.org/wvlet/): フロースタイルのクエリ言語とDBMS。独自のカラムナエンジンでクエリを実行でき、DuckDB、Trino、Snowflake、Hive向けのSQLにもコンパイルできます
 * [Uni](https://wvlet.org/uni/): Scala 3 (JVM、Scala.js、Scala Native) のための基本ライブラリ集。[Airframe](https://wvlet.org/airframe/)の後継です
-* [wvlet.org](https://wvlet.org/)、[ソフトウェア一覧](/software)も参照してください
+* [wvlet.org](https://wvlet.org/)、[プロジェクト一覧](/#projects)も参照してください
 
 ### プログラミング関連
 * GitHub <https://github.com/xerial>, <https://github.com/wvlet>
