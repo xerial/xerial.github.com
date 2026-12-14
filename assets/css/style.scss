@@ -451,6 +451,19 @@ th, td { text-align: left; padding: 0.5em 0.75em; border-bottom: 1px solid var(-
   gap: 1em;
 }
 
+.card-grid-focus {
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+}
+
+.card-grid-focus .card {
+  display: flex;
+  flex-direction: column;
+}
+
+.card-grid-focus .card p { margin-bottom: 1em; }
+
+.card-grid-focus .card-tag { margin-top: auto; align-self: flex-start; }
+
 .card-grid-compact {
   grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
 }

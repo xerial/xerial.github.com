@@ -32,8 +32,8 @@ description: >-
     <h2>Current focus</h2>
     <p class="section-sub">Projects I&rsquo;m actively designing and shipping.</p>
   </header>
-  <div class="card-grid">
-    <a class="card card-featured" href="https://wvlet.org/wvlet/">
+  <div class="card-grid card-grid-focus">
+    <a class="card" href="https://wvlet.org/wvlet/">
       <h3 class="card-title-logo"><img class="card-logo" src="/image/logos/wvlet.svg" alt="" width="40" height="40">Wvlet</h3>
       <p>A flow-style query language and DBMS. Wvlet runs queries on its own columnar engine and can also compile them to SQL for DuckDB, Trino, Snowflake, and Hive.</p>
       <span class="card-tag">Query language · DBMS</span>
