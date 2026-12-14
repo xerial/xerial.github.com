@@ -5,7 +5,7 @@ title: Top Page
 
 ### Projects
 
-- **[Wvlet](https://wvlet.org/wvlet/)**: A flow-style query language and DBMS. You write queries in the order data flows. Wvlet runs them on its own columnar engine (in-process on the JVM, Node.js, browsers, or as a native binary), and can also compile them to SQL for DuckDB, Trino, Snowflake, and Hive. ([GitHub](https://github.com/wvlet/wvlet), [Playground](https://wvlet.org/wvlet/playground/))
+- **[Wvlet](https://wvlet.org/wvlet/)**: A flow-style query language and DBMS. You write queries in the order data flows. Wvlet runs queries on its own columnar engine, in-process on the JVM, Node.js, or browsers, or as a native binary. Wvlet can also compile queries to SQL for DuckDB, Trino, Snowflake, and Hive. ([GitHub](https://github.com/wvlet/wvlet), [Playground](https://wvlet.org/wvlet/playground/))
 - **[Uni](https://wvlet.org/uni/)**: Essential Scala 3 utilities for JVM, Scala.js, and Scala Native: object wiring, logging, JSON/MessagePack, Rx, HTTP/RPC, MCP servers, and testing. The successor of [Airframe](https://wvlet.org/airframe/). ([GitHub](https://github.com/wvlet/uni))
 - See [wvlet.org](https://wvlet.org/) for both projects, and [Software]({{BASE_PATH}}/software) for other open-source projects such as sqlite-jdbc and snappy-java.
 

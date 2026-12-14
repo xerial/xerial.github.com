@@ -7,7 +7,7 @@ category : software
 ## [wvlet.org](https://wvlet.org/)
 
 ### [Wvlet](https://wvlet.org/wvlet/)
-A flow-style query language and DBMS. You start from a table and pipe it through operators, in the order data flows. Wvlet runs queries on its own columnar engine (in-process on the JVM, Node.js, browsers, or as a native binary), and can also compile them to SQL for DuckDB, Trino, Snowflake, and Hive. Python and TypeScript SDKs and a C-compatible native library let you embed it anywhere.
+A flow-style query language and DBMS. You start from a table and pipe it through operators, in the order data flows. Wvlet runs queries on its own columnar engine, in-process on the JVM, Node.js, or browsers, or as a native binary. Wvlet can also compile queries to SQL for DuckDB, Trino, Snowflake, and Hive. Wvlet has Python and TypeScript SDKs and a C-compatible native library for embedding it in other programs.
 
 * Docs: <https://wvlet.org/wvlet/docs/>, Playground: <https://wvlet.org/wvlet/playground/>
 * GitHub: <https://github.com/wvlet/wvlet>

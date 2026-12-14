@@ -6,7 +6,7 @@ title: Taro L. Saito, Ph.D.
 
 ### Profile
 
-Ph.D., Senior Principal Software Engineer at [Treasure AI](https://www.treasure.ai/) (formerly Treasure Data).
+Ph.D., Senior Principal Software Engineer at [Treasure AI](https://www.treasure.ai/), formerly Treasure Data.
 
 * [LinkedIn](https://www.linkedin.com/in/taro-l-saito-b0709387/)
 * [GitHub @xerial](https://github.com/xerial)
@@ -16,8 +16,8 @@ Ph.D., Senior Principal Software Engineer at [Treasure AI](https://www.treasure.
 
 ### Projects
 
-* [Wvlet](https://wvlet.org/wvlet/): A flow-style query language and DBMS with its own columnar engine, which can also compile queries to SQL for DuckDB, Trino, Snowflake, and Hive
-* [Uni](https://wvlet.org/uni/): Essential Scala 3 utilities for JVM, Scala.js, and Scala Native (the successor of [Airframe](https://wvlet.org/airframe/))
+* [Wvlet](https://wvlet.org/wvlet/): A flow-style query language and DBMS. Wvlet runs queries on its own columnar engine and can also compile queries to SQL for DuckDB, Trino, Snowflake, and Hive.
+* [Uni](https://wvlet.org/uni/): Essential Scala 3 utilities for JVM, Scala.js, and Scala Native. Uni is the successor of [Airframe](https://wvlet.org/airframe/).
 * See also [wvlet.org](https://wvlet.org/) and [Software]({{BASE_PATH}}/software)
 
 ### Programming
@@ -49,7 +49,7 @@ Ph.D., Senior Principal Software Engineer at [Treasure AI](https://www.treasure.
 * **March 2014 - June 2015** : Software Engineer at Treasure Data, Inc. (Japan)
 * **July 2015 - July 2018**: Software Engineer at Treasure Data, Inc. (US Headquarters)
 * **July 2018 - April 2023**: Principal Software Engineer at Treasure Data
-* **April 2023 - (current)**: Senior Principal Software Engineer at [Treasure AI](https://www.treasure.ai/) (Treasure Data was renamed Treasure AI in 2026)
+* **April 2023 - (current)**: Senior Principal Software Engineer at [Treasure AI](https://www.treasure.ai/). Treasure Data was renamed Treasure AI in 2026.
 
 ### Awards
 * **March 2014**: [Kambayashi Young Researcher Award](https://dbsj.org/overview/award/), Database Society of Japan (DBSJ)
