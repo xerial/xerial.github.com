@@ -1,0 +1,19 @@
+{%- assign nav_items = site.data.nav | default: site.nav -%}
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <nav class="site-nav" aria-label="Primary">
+      {%- assign links = "/|Home,/leo|About,/software|Software,/publication|Publications" | split: "," -%}
+      {%- for item in links -%}
+        {%- assign parts = item | split: "|" -%}
+        {%- assign href = parts[0] -%}
+        {%- assign label = parts[1] -%}
+        {%- assign current = false -%}
+        {%- if href == "/" and page.url == "/" -%}{%- assign current = true -%}{%- endif -%}
+        {%- if href != "/" and page.url contains href -%}{%- assign current = true -%}{%- endif -%}
+        <a href="{{ href | relative_url }}"{% if current %} aria-current="page"{% endif %}>{{ label }}</a>
+      {%- endfor -%}
+      <a href="https://github.com/xerial" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>

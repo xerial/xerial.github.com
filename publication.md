@@ -5,6 +5,22 @@ title: Publications
 
 [Taro L. Saito](/leo), [DBLP Entry](https://dblp.org/pid/43/1944.html)
 
+### Books
+
+- Martin Kleppmann, Chris Riccomini. **データ指向アプリケーションデザイン 第2版 ―信頼性、拡張性、保守性の高い分散システム設計の原理**
+  (Japanese edition of *Designing Data-Intensive Applications, 2nd Edition*).
+  [Taro L. Saito](/leo) (translator, 訳).
+  O&rsquo;Reilly Japan, November 2026. 664 pages. ISBN 978-4-8144-0180-2.
+  [O&rsquo;Reilly Japan](https://www.oreilly.co.jp/books/9784814401802/) ·
+  [Amazon](https://www.amazon.co.jp/dp/4814401809/)
+
+- Martin Kleppmann. **データ指向アプリケーションデザイン ―信頼性、拡張性、保守性の高い分散システム設計の原理**
+  (Japanese edition of *Designing Data-Intensive Applications*).
+  [Taro L. Saito](/leo) (supervising translator, 監訳), Ryuji Tamagawa (translator, 訳).
+  O&rsquo;Reilly Japan, July 2019.
+  [O&rsquo;Reilly Japan](https://www.oreilly.co.jp/books/9784873118703/) ·
+  [Amazon](https://www.amazon.co.jp/dp/4873118700/)
+
 ### Refereed Conference/Journal Papers
 
 - Kaina Anderson, Yohanes Yohanie Fridelin Panduman, Makoto Onizuka, [Taro L. Saito](/leo). **Hard to Read, Hard to Maintain? Refactoring Complex SQL into Wvlet Pipelines.** *Proc. VLDB Endow. (PVLDB) 19(12): 4858-4861 (2026)*. [doi:10.14778/3827998.3828140](https://doi.org/10.14778/3827998.3828140)

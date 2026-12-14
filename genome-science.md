@@ -3,7 +3,7 @@ layout: page
 title: Genome Sciences
 ---
 
-These projects were developed at the Morishita Laboratory, University of Tokyo, from 2004 to 2014. The web services listed below are no longer online; see the papers on the [Publications]({{BASE_PATH}}/publication) page for details.
+These projects were developed at the Morishita Laboratory, University of Tokyo, from 2004 to 2014. The web services listed below are no longer online; see the papers on the [Publications](/publication) page for details.
 
 ### Personal Genome Analysis
 

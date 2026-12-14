@@ -1,53 +1,54 @@
 ---
 layout: page
 title: Software
-category : software
+tagline: Open-source projects I design, build, and maintain.
 ---
 
-## [wvlet.org](https://wvlet.org/)
+## Query Languages & Data
 
-### [Wvlet](https://wvlet.org/wvlet/)
-A flow-style query language and DBMS. You start from a table and pipe it through operators, in the order data flows. Wvlet runs queries on its own columnar engine, in-process on the JVM, Node.js, or browsers, or as a native binary. Wvlet can also compile queries to SQL for DuckDB, Trino, Snowflake, and Hive. Wvlet has Python and TypeScript SDKs and a C-compatible native library for embedding it in other programs.
+### <img class="heading-logo" src="/image/logos/wvlet.svg" alt="" width="32" height="32"> [Wvlet](https://wvlet.org/wvlet/)
+A flow-style query language and DBMS. Wvlet (pronounced *weave-let*) starts
+from a table and pipes it through operators, in the order data flows. Wvlet
+runs queries on its own columnar engine, in-process on the JVM, Node.js, or
+browsers, or as a native binary. Wvlet can also compile queries to SQL for
+DuckDB, Trino, Snowflake, and Hive. Docs: <https://wvlet.org/wvlet/docs/>,
+playground: <https://wvlet.org/wvlet/playground/>, source:
+<https://github.com/wvlet/wvlet>.
 
-* Docs: <https://wvlet.org/wvlet/docs/>, Playground: <https://wvlet.org/wvlet/playground/>
-* GitHub: <https://github.com/wvlet/wvlet>
+## Scala Ecosystem
 
-### [Uni](https://wvlet.org/uni/)
-Essential Scala 3 utilities for the JVM, Scala.js, and Scala Native: object wiring, logging, JSON and MessagePack, Rx, HTTP, RPC, MCP servers, web UI, and testing, with minimal dependencies. Uni is the Scala 3 successor of Airframe, and Wvlet is built on it.
+### <img class="heading-logo" src="/image/logos/uni.svg" alt="" width="32" height="32"> [Uni](https://wvlet.org/uni/)
+Essential Scala 3 utilities for the JVM, Scala.js, and Scala Native: object
+wiring, logging, JSON and MessagePack, Rx, HTTP, RPC, MCP servers, web UI,
+and testing, with minimal dependencies. Uni is the Scala 3 successor of
+Airframe, and Wvlet is built on it. Source: <https://github.com/wvlet/uni>.
 
-* GitHub: <https://github.com/wvlet/uni>
+### <img class="heading-logo" src="/image/logos/airframe.svg" alt="" width="32" height="32"> [Airframe](https://wvlet.org/airframe)
+Essential building blocks for Scala: dependency injection, structured
+logging, RPC, HTTP, JSON, MessagePack, and the
+[AirSpec](https://wvlet.org/airframe/docs/airspec) testing framework.
+Source: <https://github.com/wvlet/airframe>.
 
-### [Airframe](https://wvlet.org/airframe/)
-A collection of libraries (logging, dependency injection, RPC, etc.) for building full-fledged applications in Scala.
-
-* GitHub: <https://github.com/wvlet/airframe>
-
-## Data Processing
+## Java Libraries
 
 ### [sqlite-jdbc](https://github.com/xerial/sqlite-jdbc)
-JDBC driver for using [SQLite](https://sqlite.org) databases in Java. SQLite is a ready-to-use relational-database engine that stores data in a single file (or multiple files).
+The JDBC driver for [SQLite](https://sqlite.org), used in thousands of
+Java and Scala projects.
 
 ### [snappy-java](https://github.com/xerial/snappy-java)
-Fast compressor and decompressor for Java.
+Fast Snappy compressor and decompressor for Java, bundled in many
+big-data stacks.
 
-### [LArray](https://github.com/xerial/larray)
-Large off-heap arrays and mmap for Java and Scala.
+### [msgpack-java](https://github.com/msgpack/msgpack-java)
+The [MessagePack](https://msgpack.org/) serializer implementation for Java.
 
-### [Silk](http://xerial.org/silk)
-Framework for managing data processing workflows for SQL and Unix commands.
-
-* GitHub: <https://github.com/xerial/silk>
-
-## Scala sbt plugins
-
-### [sbt-sonatype](https://github.com/xerial/sbt-sonatype)
-An sbt plugin for publishing Scala and Java projects to the Maven Central repository.
+## sbt Plugins
 
 ### [sbt-pack](https://github.com/xerial/sbt-pack)
-An sbt plugin for creating distributable Scala packages.
+Create distributable Scala application packages from sbt.
+
+### [sbt-sonatype](https://github.com/xerial/sbt-sonatype)
+Publish Scala and Java projects to Maven Central directly from sbt.
 
 ### [sbt-sql](https://github.com/xerial/sbt-sql)
-An sbt plugin for generating Scala case classes from SQL files.
-
-### [sbt-jcheckstyle](https://github.com/xerial/sbt-jcheckstyle)
-An sbt plugin for checking Java code style.
+Generate Scala case classes from `.sql` files at compile time.

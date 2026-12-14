@@ -3,7 +3,7 @@ layout: page
 title: 斉藤 太郎 (Taro L. Saito, PhD)
 lang: ja
 ---
-![leo]({{SITE_URL}}/image/leo.png) ![email]({{SITE_URL}}/image/leo-email.png) [English](/leo)/Japanese
+![斉藤太郎](/image/leo.png) ![leo at xerial dot org](/image/leo-email.png) [English](/leo) / Japanese
 
 Senior Principal Software Engineer, [Treasure AI](https://www.treasure.ai/) (旧 Treasure Data)
 
@@ -18,7 +18,7 @@ Senior Principal Software Engineer, [Treasure AI](https://www.treasure.ai/) (旧
 ### プロジェクト
 * [Wvlet](https://wvlet.org/wvlet/): フロースタイルのクエリ言語とDBMS。独自のカラムナエンジンでクエリを実行でき、DuckDB、Trino、Snowflake、Hive向けのSQLにもコンパイルできます
 * [Uni](https://wvlet.org/uni/): Scala 3 (JVM、Scala.js、Scala Native) のための基本ライブラリ集。[Airframe](https://wvlet.org/airframe/)の後継です
-* [wvlet.org](https://wvlet.org/)、[ソフトウェア一覧]({{BASE_PATH}}/software)も参照してください
+* [wvlet.org](https://wvlet.org/)、[ソフトウェア一覧](/software)も参照してください
 
 ### プログラミング関連
 * GitHub <https://github.com/xerial>, <https://github.com/wvlet>
@@ -28,7 +28,7 @@ Senior Principal Software Engineer, [Treasure AI](https://www.treasure.ai/) (旧
 
 ## 紹介記事
 
-2008年4月 NTTサイバー研の鬼塚さんとのインタビュー（電子情報通信学会 ニュースレター）記事。([PDF]({{BASE_PATH}}/pub/paper/2008/letter1.pdf))
+2008年4月 NTTサイバー研の鬼塚さんとのインタビュー（電子情報通信学会 ニュースレター）記事。([PDF](/pub/paper/2008/letter1.pdf))
 
 ## 履歴 (CV: Curriculum Vitae)
 
@@ -44,6 +44,11 @@ Senior Principal Software Engineer, [Treasure AI](https://www.treasure.ai/) (旧
 - 2014年3月 - 2018年7月: Software Engineer, Treasure Data
 - 2018年7月 - 2023年4月: Principal Software Engineer, Treasure Data
 - 2023年4月 - 現在: Senior Principal Software Engineer, [Treasure AI](https://www.treasure.ai/) (2026年に Treasure Data から社名変更)
+
+## 書籍
+
+* [データ指向アプリケーションデザイン 第2版](https://www.oreilly.co.jp/books/9784814401802/) (Martin Kleppmann、Chris Riccomini 著、斉藤 太郎 訳、オライリー・ジャパン、2026年11月)
+* [データ指向アプリケーションデザイン](https://www.oreilly.co.jp/books/9784873118703/) (Martin Kleppmann 著、斉藤 太郎 監訳、玉川 竜司 訳、オライリー・ジャパン、2019年7月)
 
 ## 論文
 
