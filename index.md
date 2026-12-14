@@ -112,6 +112,7 @@ description: >-
     <h2>Recent updates</h2>
   </header>
   <ul>
+    <li>2026-11: <strong>データ指向アプリケーションデザイン 第2版</strong>, the Japanese translation of <em>Designing Data-Intensive Applications, 2nd Edition</em> by Martin Kleppmann and Chris Riccomini. O&rsquo;Reilly Japan. <a href="https://www.oreilly.co.jp/books/9784814401802/">O&rsquo;Reilly Japan</a> · <a href="https://www.amazon.co.jp/dp/4814401809/">Amazon</a></li>
     <li>2026: <strong>Hard to Read, Hard to Maintain? Refactoring Complex SQL into Wvlet Pipelines.</strong> PVLDB 19(12), 2026. <a href="https://doi.org/10.14778/3827998.3828140">doi:10.14778/3827998.3828140</a></li>
     <li>2026-12-14: Updated the <a href="/publication">publication list</a> from DBLP and fixed broken links.</li>
   </ul>

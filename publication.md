@@ -7,6 +7,13 @@ title: Publications
 
 ### Books
 
+- Martin Kleppmann, Chris Riccomini. **データ指向アプリケーションデザイン 第2版 ―信頼性、拡張性、保守性の高い分散システム設計の原理**
+  (Japanese edition of *Designing Data-Intensive Applications, 2nd Edition*).
+  [Taro L. Saito](/leo) (translator, 訳).
+  O&rsquo;Reilly Japan, November 2026. 664 pages. ISBN 978-4-8144-0180-2.
+  [O&rsquo;Reilly Japan](https://www.oreilly.co.jp/books/9784814401802/) ·
+  [Amazon](https://www.amazon.co.jp/dp/4814401809/)
+
 - Martin Kleppmann. **データ指向アプリケーションデザイン ―信頼性、拡張性、保守性の高い分散システム設計の原理**
   (Japanese edition of *Designing Data-Intensive Applications*).
   [Taro L. Saito](/leo) (supervising translator, 監訳), Ryuji Tamagawa (translator, 訳).
