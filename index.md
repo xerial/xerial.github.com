@@ -2,9 +2,9 @@
 layout: default
 title: xerial.org
 description: >-
-  Personal site of Taro L. Saito — Senior Principal Software Engineer at
-  Treasure Data, Ph.D. in Computer Science from the University of Tokyo.
-  Creator of Wvlet, Airframe, sqlite-jdbc, and snappy-java.
+  Personal site of Taro L. Saito, Senior Principal Software Engineer at
+  Treasure AI and Ph.D. in Computer Science from the University of Tokyo.
+  Creator of Wvlet, Uni, Airframe, sqlite-jdbc, and snappy-java.
 ---
 
 <section class="hero">
@@ -14,15 +14,15 @@ description: >-
   <h1 class="hero-name">Taro L. Saito</h1>
   <p class="hero-role">
     Senior Principal Software Engineer at
-    <a href="https://www.treasuredata.com/">Treasure Data</a> &middot;
+    <a href="https://www.treasure.ai/">Treasure AI</a> &middot;
     Ph.D., Computer Science &middot; Cupertino, CA
   </p>
   <p class="hero-bio">
-    I design query languages, distributed query engines, and open-source
-    infrastructure for data at scale. Currently building
-    <a href="https://wvlet.org/wvlet/">Wvlet</a> — a flow-style query language
-    for SQL engines — alongside the
-    <a href="https://wvlet.org/airframe">Airframe</a> ecosystem for Scala.
+    I design query languages, query engines, and open-source
+    infrastructure for data at scale. I am currently building
+    <a href="https://wvlet.org/wvlet/">Wvlet</a>, a flow-style query language
+    and DBMS, and <a href="https://wvlet.org/uni/">Uni</a>, the Scala 3
+    library that Wvlet is built on.
   </p>
   {% include social.html %}
 </section>
@@ -35,18 +35,18 @@ description: >-
   <div class="card-grid">
     <a class="card card-featured" href="https://wvlet.org/wvlet/">
       <h3>Wvlet</h3>
-      <p>A flow-style query language that compiles to SQL for DuckDB, Trino, Hive, and other engines. Designed for composable, reproducible data pipelines.</p>
-      <span class="card-tag">Scala · Query Language</span>
+      <p>A flow-style query language and DBMS. Wvlet runs queries on its own columnar engine and can also compile them to SQL for DuckDB, Trino, Snowflake, and Hive.</p>
+      <span class="card-tag">Query language · DBMS</span>
+    </a>
+    <a class="card" href="https://wvlet.org/uni/">
+      <h3>Uni</h3>
+      <p>Essential Scala 3 utilities for JVM, Scala.js, and Scala Native: object wiring, logging, JSON and MessagePack, Rx, HTTP, RPC, MCP servers, and testing. Uni is the successor of Airframe.</p>
+      <span class="card-tag">Scala 3</span>
     </a>
     <a class="card" href="https://wvlet.org/airframe">
       <h3>Airframe</h3>
-      <p>Essential building blocks for Scala — DI, logging, RPC, HTTP, JSON, MessagePack, AirSpec testing framework.</p>
+      <p>Essential building blocks for Scala: dependency injection, logging, RPC, HTTP, JSON, MessagePack, and the AirSpec testing framework.</p>
       <span class="card-tag">Scala</span>
-    </a>
-    <a class="card" href="https://wvlet.org/uni/">
-      <h3>uni</h3>
-      <p>Essential Scala utilities refined for Scala 3 with minimal dependencies — design, logging, JSON, Rx, HTTP.</p>
-      <span class="card-tag">Scala 3</span>
     </a>
     <a class="card" href="https://github.com/wvlet/runi">
       <h3>Runi</h3>
@@ -64,7 +64,7 @@ description: >-
   <div class="card-grid">
     <a class="card" href="https://github.com/xerial/sqlite-jdbc">
       <h3>sqlite-jdbc</h3>
-      <p>The JDBC driver for SQLite — embedded in thousands of Java and Scala projects across the ecosystem.</p>
+      <p>The JDBC driver for SQLite, used in thousands of Java and Scala projects.</p>
       <span class="card-tag">Java</span>
     </a>
     <a class="card" href="https://github.com/xerial/snappy-java">
@@ -103,7 +103,7 @@ description: >-
       <p>Peer-reviewed papers on databases, query processing, and genome informatics.</p>
     </a>
     <a class="card card-minimal" href="/genome-science">
-      <h3>Genome Science</h3>
+      <h3>Genome Sciences</h3>
       <p>Personal genome analysis, genome browsers, and sequence alignment.</p>
     </a>
     <a class="card card-minimal" href="https://medium.com/@taroleo">
@@ -117,6 +117,16 @@ description: >-
   </div>
 </section>
 
+<section class="section">
+  <header class="section-header">
+    <h2>Recent updates</h2>
+  </header>
+  <ul>
+    <li>2026: <strong>Hard to Read, Hard to Maintain? Refactoring Complex SQL into Wvlet Pipelines.</strong> PVLDB 19(12), 2026. <a href="https://doi.org/10.14778/3827998.3828140">doi:10.14778/3827998.3828140</a></li>
+    <li>2026-12-14: Updated the <a href="/publication">publication list</a> from DBLP and fixed broken links.</li>
+  </ul>
+</section>
+
 <section class="section section-about">
   <header class="section-header">
     <h2>About</h2>
@@ -125,7 +135,7 @@ description: >-
     I&rsquo;m based in Cupertino, California, originally from Tokyo. I earned
     my Ph.D. from the Department of Computer Science at the University of
     Tokyo, and spent seven years as an assistant professor in computational
-    biology before joining Treasure Data in 2014. My work spans query
+    biology before joining Treasure Data, now Treasure AI, in 2014. My work spans query
     languages, query optimization, transaction processing, cluster computing,
     and genome informatics.
   </p>

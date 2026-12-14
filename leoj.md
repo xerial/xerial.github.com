@@ -5,23 +5,26 @@ lang: ja
 ---
 ![斉藤太郎](/image/leo.png) ![leo at xerial dot org](/image/leo-email.png) [English](/leo) / Japanese
 
-ソフトウェアエンジニア, [Treasure Data](http://www.treasuredata.com/)
+Senior Principal Software Engineer, [Treasure AI](https://www.treasure.ai/) (旧 Treasure Data)
 
-* Twitter <https://twitter.com/taroleo>
+* X (旧Twitter) [@taroleo](https://x.com/taroleo)
+* [Mastodon @taroleo](https://mastodon.social/@taroleo)
 * 書き物 [Medium](https://medium.com/@taroleo)
 
 データベースジャーナルクラブを管理しています:
 - [Database Journal at Medium](https://medium.com/db-journal)
-- [Google+](https://plus.google.com/u/2/communities/109432920533282111188)
-- [Twitter @db_journal](https://twitter.com/db_journal)
+- [X @db_journal](https://x.com/db_journal)
+
+### プロジェクト
+* [Wvlet](https://wvlet.org/wvlet/): フロースタイルのクエリ言語とDBMS。独自のカラムナエンジンでクエリを実行でき、DuckDB、Trino、Snowflake、Hive向けのSQLにもコンパイルできます
+* [Uni](https://wvlet.org/uni/): Scala 3 (JVM、Scala.js、Scala Native) のための基本ライブラリ集。[Airframe](https://wvlet.org/airframe/)の後継です
+* [wvlet.org](https://wvlet.org/)、[ソフトウェア一覧](/software)も参照してください
 
 ### プログラミング関連
-* GitHub <https://github.com/xerial>
-* BitBucket <https://bitbucket.org/xerial>
+* GitHub <https://github.com/xerial>, <https://github.com/wvlet>
 
 ### ブログ
-* Leo's Chronicle (日本語): <http://leoclock.blogspot.com>
-* Xerial Blog: <http://voice.xerial.org>
+* Leo's Chronicle (日本語): <https://leoclock.blogspot.com>
 
 ## 紹介記事
 
@@ -37,21 +40,25 @@ lang: ja
 - 2004年4月 : 東京大学大学院 情報理工学系研究科コンピュータ科学専攻 博士課程入学
 - 2005年4月 - 2007年3月 : 日本学術振興会特別研究員
 - 2007年3月 : 東京大学大学院 情報理工学系研究科コンピュータ科学専攻 博士課程修了。情報理工学博士(PhD)取得
-- 2007年4月 - 2014年2月: 東京大学大学院 新領域創成科学研究科 情報生命科学専攻 [森下研究室](http://mlab.cb.k.u-tokyo.ac.jp/) 助教
-- 2014年3月 - 現在: ソフトウェアエンジニア, [Treasure Data](http://www.treasuredata.com/)
+- 2007年4月 - 2014年2月: 東京大学大学院 新領域創成科学研究科 情報生命科学専攻 [森下研究室](https://mlab.cb.k.u-tokyo.ac.jp/) 助教
+- 2014年3月 - 2018年7月: Software Engineer, Treasure Data
+- 2018年7月 - 2023年4月: Principal Software Engineer, Treasure Data
+- 2023年4月 - 現在: Senior Principal Software Engineer, [Treasure AI](https://www.treasure.ai/) (2026年に Treasure Data から社名変更)
 
 ## 論文
 
 * [論文リスト](/publication)を参照してください
+* [DBLP](https://dblp.org/pid/43/1944.html)
 
 ## 授賞
-* 2014年3月 [上林奨励賞](http://dbsj.org/overview/award/)
+* 2014年3月 [上林奨励賞](https://dbsj.org/overview/award/)
   * データベース，メディアコンテンツ，情報マネージメント，ソーシャルコンピューティングに関する研究や技術に対して国際的に優れた貢献を行った若手研究者に対して贈られる賞
-  * [「アカデミアからビジネスのデータベースの世界へ」](http://dbsj.org/dbjapan/2014/msg00094.html) 授賞記念による寄稿 
+  * 「アカデミアからビジネスのデータベースの世界へ」 授賞記念による寄稿
 
 
 ## 研究内容
 
+* クエリ言語とクエリ最適化 ([Wvlet](https://wvlet.org/wvlet/))
 * ゲノムサイエンスのための分散計算処理機構
 * ゲノム情報処理のためのデータベースシステム
 * XMLなどの木構造データのための、データベースシステムの開発と問い合わせ最適化
@@ -71,5 +78,6 @@ lang: ja
 - Perl (昔はWebサーバーをperlで書いていたけれど、Javaになってから使わなくなりました)
 - Ruby (一括処理スクリプトを書くときはもっぱらRuby）
 - Scala (2010年頃からのメイン言語. 今は完全にJavaからScalaへ移行してしまっています)
- - Scala Cookbook を書いています <http://xerial.org/scala-cookbook>
+  - Scala Cookbook を書いています <http://xerial.org/scala-cookbook>
+- Rust, TypeScript
 

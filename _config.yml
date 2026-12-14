@@ -1,7 +1,7 @@
 title: xerial.org
 description: >-
-  Personal site of Taro L. Saito — Senior Principal Software Engineer at
-  Treasure Data, Ph.D. in Computer Science from the University of Tokyo.
+  Personal site of Taro L. Saito, Senior Principal Software Engineer at
+  Treasure AI and Ph.D. in Computer Science from the University of Tokyo.
 url: https://xerial.org
 lang: en
 
@@ -16,13 +16,20 @@ social:
     - https://github.com/xerial
     - https://www.linkedin.com/in/taro-l-saito-b0709387/
     - https://mastodon.social/@taroleo
-    - https://twitter.com/taroleo
+    - https://x.com/taroleo
 
 permalink: pretty
 markdown: kramdown
 highlighter: rouge
 sass:
   style: compressed
+
+# Google Analytics 4. head.html emits the tag only when JEKYLL_ENV=production.
+google_analytics: G-516Y67WX9S
+
+# Keep the feed at the URL the old site used.
+feed:
+  path: atom.xml
 
 plugins:
   - jekyll-seo-tag

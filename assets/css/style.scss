@@ -247,6 +247,30 @@ th, td { text-align: left; padding: 0.5em 0.75em; border-bottom: 1px solid var(-
   border-radius: 2px;
 }
 
+/* Gradient nav banner */
+.site-header {
+  background: linear-gradient(120deg, #1d3f63 0%, #2f5f8f 55%, #3f86b8 100%);
+  border-bottom: 0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+}
+
+.site-header .site-title,
+.site-header .site-title:hover { color: #f0f6fc; }
+
+.site-header .site-nav a { color: rgba(240, 246, 252, 0.8); }
+
+.site-header .site-nav a:hover,
+.site-header .site-nav a:focus-visible,
+.site-header .site-nav a[aria-current="page"] { color: #ffffff; }
+
+.site-header .site-nav a[aria-current="page"]::after { background: #ffffff; }
+
+@media (prefers-color-scheme: dark) {
+  .site-header {
+    background: linear-gradient(120deg, #0d1b2a 0%, #16314f 60%, #1f4a73 100%);
+  }
+}
+
 .site-main {
   max-width: var(--maxw);
   margin: 0 auto;

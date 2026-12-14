@@ -11,3 +11,6 @@ Thumbs.db
 .DS_Store
 
 !.gitkeep
+vendor/
+.bundle/
+.jekyll-cache/

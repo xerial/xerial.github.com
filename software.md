@@ -7,23 +7,27 @@ tagline: Open-source projects I design, build, and maintain.
 ## Query Languages & Data
 
 ### [Wvlet](https://wvlet.org/wvlet/)
-A flow-style query language for SQL engines. Wvlet (pronounced *weave-let*)
-compiles to SQL for DuckDB, Trino, Hive, and other engines, making data
-pipelines composable and reproducible. Source:
+A flow-style query language and DBMS. Wvlet (pronounced *weave-let*) starts
+from a table and pipes it through operators, in the order data flows. Wvlet
+runs queries on its own columnar engine, in-process on the JVM, Node.js, or
+browsers, or as a native binary. Wvlet can also compile queries to SQL for
+DuckDB, Trino, Snowflake, and Hive. Docs: <https://wvlet.org/wvlet/docs/>,
+playground: <https://wvlet.org/wvlet/playground/>, source:
 <https://github.com/wvlet/wvlet>.
 
 ## Scala Ecosystem
 
+### [Uni](https://wvlet.org/uni/)
+Essential Scala 3 utilities for the JVM, Scala.js, and Scala Native: object
+wiring, logging, JSON and MessagePack, Rx, HTTP, RPC, MCP servers, web UI,
+and testing, with minimal dependencies. Uni is the Scala 3 successor of
+Airframe, and Wvlet is built on it. Source: <https://github.com/wvlet/uni>.
+
 ### [Airframe](https://wvlet.org/airframe)
-Essential building blocks for Scala — dependency injection, structured
+Essential building blocks for Scala: dependency injection, structured
 logging, RPC, HTTP, JSON, MessagePack, and the
 [AirSpec](https://wvlet.org/airframe/docs/airspec) testing framework.
 Source: <https://github.com/wvlet/airframe>.
-
-### [uni](https://wvlet.org/uni/)
-Essential Scala utilities, refined for Scala 3 with minimal dependencies —
-Design (DI), logging, JSON, MessagePack, Rx, HTTP client, control flow.
-Source: <https://github.com/wvlet/uni>.
 
 ### [LArray](https://github.com/xerial/larray)
 Large off-heap arrays and memory-mapped files for Java and Scala, beyond
@@ -38,9 +42,8 @@ reliable infrastructure and CLI tools.
 ## Java Libraries
 
 ### [sqlite-jdbc](https://github.com/xerial/sqlite-jdbc)
-The JDBC driver for [SQLite](https://sqlite.org). Embedded in thousands of
-Java and Scala projects; one of the most widely used JDBC drivers in the
-ecosystem.
+The JDBC driver for [SQLite](https://sqlite.org), used in thousands of
+Java and Scala projects.
 
 ### [snappy-java](https://github.com/xerial/snappy-java)
 Fast Snappy compressor and decompressor for Java, bundled in many
