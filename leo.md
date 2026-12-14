@@ -42,15 +42,15 @@ of Tokyo. Creator of [Wvlet](https://wvlet.org/wvlet/),
 
 ### Curriculum Vitae
 
-* **Mar 2002** — B.S., Information Science, Faculty of Science, University of Tokyo
-* **Mar 2004** — M.S., Computer Science, Graduate School of Information Science and Technology, University of Tokyo
-* **Apr 2005 – Mar 2007** — Research Fellow, Japan Society for the Promotion of Science (JSPS)
-* **Mar 2007** — Ph.D., Computer Science, Graduate School of Information Science and Technology, University of Tokyo
-* **Apr 2007 – Feb 2014** — Assistant Professor, [Morishita Laboratory](https://mlab.cb.k.u-tokyo.ac.jp), Department of Computational Biology, Graduate School of Frontier Sciences, University of Tokyo
-* **Mar 2014 – Jun 2015** — Software Engineer, Treasure Data, Inc. (Japan)
-* **Jul 2015 – Jun 2018** — Software Engineer, Treasure Data, Inc. (US HQ)
-* **Jul 2018 – Mar 2023** — Principal Software Engineer, Treasure Data
 * **Apr 2023 – present** — Senior Principal Software Engineer, [Treasure AI](https://www.treasure.ai/). Treasure Data was renamed Treasure AI in 2026.
+* **Jul 2018 – Mar 2023** — Principal Software Engineer, Treasure Data
+* **Jul 2015 – Jun 2018** — Software Engineer, Treasure Data, Inc. (US HQ)
+* **Mar 2014 – Jun 2015** — Software Engineer, Treasure Data, Inc. (Japan)
+* **Apr 2007 – Feb 2014** — Assistant Professor, [Morishita Laboratory](https://mlab.cb.k.u-tokyo.ac.jp), Department of Computational Biology, Graduate School of Frontier Sciences, University of Tokyo
+* **Mar 2007** — Ph.D., Computer Science, Graduate School of Information Science and Technology, University of Tokyo
+* **Apr 2005 – Mar 2007** — Research Fellow, Japan Society for the Promotion of Science (JSPS)
+* **Mar 2004** — M.S., Computer Science, Graduate School of Information Science and Technology, University of Tokyo
+* **Mar 2002** — B.S., Information Science, Faculty of Science, University of Tokyo
 
 ### Awards
 
