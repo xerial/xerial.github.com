@@ -29,16 +29,6 @@ logging, RPC, HTTP, JSON, MessagePack, and the
 [AirSpec](https://wvlet.org/airframe/docs/airspec) testing framework.
 Source: <https://github.com/wvlet/airframe>.
 
-### [LArray](https://github.com/xerial/larray)
-Large off-heap arrays and memory-mapped files for Java and Scala, beyond
-the 2 GB JVM array limit.
-
-## Rust
-
-### [Runi](https://github.com/wvlet/runi)
-A curated collection of small, composable Rust libraries for building
-reliable infrastructure and CLI tools.
-
 ## Java Libraries
 
 ### [sqlite-jdbc](https://github.com/xerial/sqlite-jdbc)

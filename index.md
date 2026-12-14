@@ -48,11 +48,6 @@ description: >-
       <p>Essential building blocks for Scala: dependency injection, logging, RPC, HTTP, JSON, MessagePack, and the AirSpec testing framework.</p>
       <span class="card-tag">Scala</span>
     </a>
-    <a class="card" href="https://github.com/wvlet/runi">
-      <h3>Runi</h3>
-      <p>A curated collection of small, composable Rust libraries for reliable infrastructure and CLI tools.</p>
-      <span class="card-tag">Rust</span>
-    </a>
   </div>
 </section>
 
@@ -71,11 +66,6 @@ description: >-
       <h3>snappy-java</h3>
       <p>Fast Snappy compression and decompression for Java. A standard dependency in many big-data stacks.</p>
       <span class="card-tag">Java</span>
-    </a>
-    <a class="card" href="https://github.com/xerial/larray">
-      <h3>LArray</h3>
-      <p>Large off-heap arrays and memory-mapped files for Java and Scala, beyond the 2 GB JVM array limit.</p>
-      <span class="card-tag">Scala</span>
     </a>
     <a class="card" href="https://github.com/xerial/sbt-pack">
       <h3>sbt-pack</h3>

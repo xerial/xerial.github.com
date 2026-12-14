@@ -28,7 +28,6 @@ of Tokyo. Creator of [Wvlet](https://wvlet.org/wvlet/),
   * [Wvlet](https://wvlet.org/wvlet/): flow-style query language and DBMS
   * [Uni](https://wvlet.org/uni/): essential Scala 3 utilities, the successor of Airframe
   * [Airframe](https://wvlet.org/airframe): essential building blocks for Scala
-  * [Runi](https://github.com/wvlet/runi): curated Rust foundation libraries
 
 ### Publications
 
