@@ -24,7 +24,7 @@ of Tokyo. Creator of [Wvlet](https://wvlet.org/wvlet/),
 
 * Primary languages today: Scala, Rust, TypeScript
 * Other languages I&rsquo;ve shipped with: Java, C/C++, Ruby, Python, Perl, R, Scheme, OCaml, Z80
-* Current open-source work. See also [Software](/software) and [wvlet.org](https://wvlet.org/).
+* Current open-source work. See also the [projects on the home page](/#projects) and [wvlet.org](https://wvlet.org/).
   * [Wvlet](https://wvlet.org/wvlet/): flow-style query language and DBMS
   * [Uni](https://wvlet.org/uni/): essential Scala 3 utilities, the successor of Airframe
   * [Airframe](https://wvlet.org/airframe): essential building blocks for Scala

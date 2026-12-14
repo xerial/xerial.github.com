@@ -3,7 +3,7 @@
   <div class="site-header-inner">
     <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
     <nav class="site-nav" aria-label="Primary">
-      {%- assign links = "/|Home,/leo|About,/software|Software,/publication|Publications" | split: "," -%}
+      {%- assign links = "/|Home,/leo|About,/publication|Publications" | split: "," -%}
       {%- for item in links -%}
         {%- assign parts = item | split: "|" -%}
         {%- assign href = parts[0] -%}

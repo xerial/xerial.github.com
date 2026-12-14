@@ -5,6 +5,8 @@ description: >-
   Personal site of Taro L. Saito, Senior Principal Software Engineer at
   Treasure AI and Ph.D. in Computer Science from the University of Tokyo.
   Creator of Wvlet, Uni, Airframe, sqlite-jdbc, and snappy-java.
+redirect_from:
+  - /software/
 ---
 
 <section class="hero">
@@ -38,7 +40,7 @@ description: >-
   </ul>
 </section>
 
-<section class="section">
+<section class="section" id="projects">
   <header class="section-header">
     <h2>Current focus</h2>
     <p class="section-sub">Projects I&rsquo;m actively designing and shipping.</p>
@@ -93,9 +95,14 @@ description: >-
       <p>Publish Scala and Java projects to Maven Central directly from sbt.</p>
       <span class="card-tag">sbt</span>
     </a>
+    <a class="card" href="https://github.com/xerial/sbt-sql">
+      <h3>sbt-sql</h3>
+      <p>Generate Scala case classes from SQL files at compile time.</p>
+      <span class="card-tag">sbt</span>
+    </a>
   </div>
   <p class="section-footer">
-    <a href="/software" class="link-arrow">See all software &rarr;</a>
+    <a href="https://github.com/xerial" class="link-arrow">More projects on GitHub &rarr;</a>
   </p>
 </section>
 
