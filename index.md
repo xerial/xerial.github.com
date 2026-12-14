@@ -9,7 +9,7 @@ description: >-
 
 <section class="hero">
   <div class="hero-avatar">
-    <img src="/image/leo.png" alt="Portrait of Taro L. Saito" width="160" height="160" loading="eager">
+    <img src="/image/leo.png" alt="Portrait of Taro L. Saito" width="96" height="96" loading="eager">
   </div>
   <h1 class="hero-name">Taro L. Saito</h1>
   <p class="hero-role">
