@@ -43,8 +43,8 @@ of Tokyo. Creator of [Wvlet](https://wvlet.org/wvlet/),
 ### Curriculum Vitae
 
 * **Apr 2023 – present** — Senior Principal Software Engineer, [Treasure AI](https://www.treasure.ai/). Treasure Data was renamed Treasure AI in 2026.
-* **Jul 2018 – Mar 2023** — Principal Software Engineer, Treasure Data
-* **Jul 2015 – Jun 2018** — Software Engineer, Treasure Data, Inc. (US HQ)
+* **Jul 2018 – Apr 2023** — Principal Software Engineer, Treasure Data
+* **Jul 2015 – Jul 2018** — Software Engineer, Treasure Data, Inc. (US HQ)
 * **Mar 2014 – Jun 2015** — Software Engineer, Treasure Data, Inc. (Japan)
 * **Apr 2007 – Feb 2014** — Assistant Professor, [Morishita Laboratory](https://mlab.cb.k.u-tokyo.ac.jp), Department of Computational Biology, Graduate School of Frontier Sciences, University of Tokyo
 * **Mar 2007** — Ph.D., Computer Science, Graduate School of Information Science and Technology, University of Tokyo
