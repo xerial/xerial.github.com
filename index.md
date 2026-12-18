@@ -34,10 +34,21 @@ redirect_from:
     <h2>Recent updates</h2>
   </header>
   <ul>
+    <li>2026-12-17: Slides: <a href="/slides/2026-12-17-ddia2-in-30min/">30分でわかるデータ指向アプリケーションデザイン 第2版</a> (in Japanese).</li>
     <li>2026-12-14: Updated the <a href="/publication">publication list</a> from DBLP and fixed broken links.</li>
     <li>2026-11: <strong>データ指向アプリケーションデザイン 第2版</strong>, the Japanese translation of <em>Designing Data-Intensive Applications, 2nd Edition</em> by Martin Kleppmann and Chris Riccomini. O&rsquo;Reilly Japan. <a href="https://www.oreilly.co.jp/books/9784814401802/">O&rsquo;Reilly Japan</a> · <a href="https://www.amazon.co.jp/dp/4814401809/">Amazon</a></li>
     <li>2026: <strong>Hard to Read, Hard to Maintain? Refactoring Complex SQL into Wvlet Pipelines.</strong> PVLDB 19(12), 2026. <a href="https://doi.org/10.14778/3827998.3828140">doi:10.14778/3827998.3828140</a></li>
   </ul>
+</section>
+
+<section class="section" id="talks">
+  <header class="section-header">
+    <h2>Talks</h2>
+    <p class="section-sub">30分でわかるデータ指向アプリケーションデザイン 第2版 (2026-12-17, in Japanese). <a href="/slides/2026-12-17-ddia2-in-30min/">Open full screen</a></p>
+  </header>
+  <div style="position: relative; width: 100%; aspect-ratio: 16 / 9;">
+    <iframe src="/slides/2026-12-17-ddia2-in-30min/?embed=1" title="30分でわかるデータ指向アプリケーションデザイン 第2版" loading="lazy" allowfullscreen style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0; border-radius: 12px;"></iframe>
+  </div>
 </section>
 
 <section class="section" id="projects">
